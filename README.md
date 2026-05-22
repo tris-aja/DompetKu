@@ -65,7 +65,7 @@ const [catatanKeuangan, setCatatanKeuangan] = useState([
 ---
 
 ## Cara Menjalankan
-1. **Clone repositori**: git clone [https://github.com/tris-aja/UTS-DompetKu-App.git](https://github.com/tris-aja/UTS-DompetKu-App.git)
+1. **Clone repositori**: git clone [https://github.com/tris-aja/Dompetku.git](https://github.com/tris-aja/Dompetku.git)
 2. **Masuk ke direktori project:**: cd DompetKu-App
 3. **Install dependensi**: npm install
 4. **Jalankan project**: npx expo start
